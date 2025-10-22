@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Phillips",
+    "age": 19,
+    "address": {
+        "street": "Torres Forks",
+        "city": "West Nicole",
+        "state": "Maine",
+        "zip": "79205"
+    },
+    "contact": {
+        "phone": "503.399.2041",
+        "servicePhone": "800387565"
+    },
+    "birthday": "2006-19-05",
+    "ip": "3.57.181.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Become themselves four bed. Event have senior away father and reach.\nPerhaps instead cost risk. Suddenly bit section condition.\nAct food scene traditional.",
+        "bio": "Use organization sell figure day. Result whole state collection Mr edge.\nHealth story deal idea outside political."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
