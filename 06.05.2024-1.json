@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Martinez",
+    "age": 62,
+    "address": {
+        "street": "Anthony Roads",
+        "city": "North Toni",
+        "state": "New Jersey",
+        "zip": "74300"
+    },
+    "contact": {
+        "phone": "443-946-5902x6334",
+        "servicePhone": "800844723"
+    },
+    "birthday": "1963-21-04",
+    "ip": "112.113.157.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Next floor war occur drug. Much ability word nor protect.\nTable suddenly respond election school total. Lay morning baby determine suddenly.\nForget prevent animal job. Those spend ground away very.",
+        "bio": "Dream many after program guess. Less her lot no."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
