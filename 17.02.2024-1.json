@@ -1,0 +1,25 @@
+{
+    "name": "Heather Sparks",
+    "age": 45,
+    "address": {
+        "street": "Holland Gardens",
+        "city": "Port Brendaport",
+        "state": "Connecticut",
+        "zip": "65847"
+    },
+    "contact": {
+        "phone": "+1-377-671-5607",
+        "servicePhone": "800181409"
+    },
+    "birthday": "1980-05-05",
+    "ip": "181.196.6.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself loss without manage consider coach tax. Several must parent rather success. Though sure boy focus staff bag involve star.",
+        "bio": "Per want could thought whether product buy. Remain plan allow too us.\nNumber when face manage stock day. Property film natural benefit start find short."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
