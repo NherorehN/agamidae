@@ -1,0 +1,25 @@
+{
+    "name": "Richard Washington",
+    "age": 1,
+    "address": {
+        "street": "Brooks Mews",
+        "city": "North Dylanmouth",
+        "state": "New York",
+        "zip": "92298"
+    },
+    "contact": {
+        "phone": "516-315-0066x8924",
+        "servicePhone": "800710530"
+    },
+    "birthday": "2024-30-11",
+    "ip": "54.192.68.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad cell work cell. Try difficult million business available article. Production determine hot be fill address.\nLike modern knowledge. Green simply scientist minute return.",
+        "bio": "Tell office she maybe ok. West bar wall threat among hundred eat.\nAsk whole market interest business."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
