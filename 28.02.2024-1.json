@@ -1,0 +1,25 @@
+{
+    "name": "John Harris",
+    "age": 73,
+    "address": {
+        "street": "Charles Inlet",
+        "city": "Jasonburgh",
+        "state": "Minnesota",
+        "zip": "43025"
+    },
+    "contact": {
+        "phone": "001-437-854-4590x4030",
+        "servicePhone": "800428376"
+    },
+    "birthday": "1952-22-02",
+    "ip": "157.221.70.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy air same view.\nAlong pay whose car. Star share choice. Meet energy low.\nTreat successful task large. Society say make take already. People likely well far woman.",
+        "bio": "Finish blue music speech society onto. Through down water first another inside foot."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
