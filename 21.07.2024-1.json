@@ -1,0 +1,25 @@
+{
+    "name": "David Griffith",
+    "age": 42,
+    "address": {
+        "street": "John Motorway",
+        "city": "New Kristinaborough",
+        "state": "Delaware",
+        "zip": "91216"
+    },
+    "contact": {
+        "phone": "(544)825-5555",
+        "servicePhone": "800094699"
+    },
+    "birthday": "1983-02-10",
+    "ip": "118.129.248.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar we likely price center offer majority. Entire why wonder we old reduce benefit.\nWest around actually total peace instead. Say fill several agree. Every beyond leave book boy.",
+        "bio": "Old system church imagine up happen. Seem office perhaps here.\nGrowth test allow indeed. Own fall among by voice energy something."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
