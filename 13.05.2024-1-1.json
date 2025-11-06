@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Thomas",
+    "age": 113,
+    "address": {
+        "street": "Taylor Fort",
+        "city": "Douglasland",
+        "state": "Maryland",
+        "zip": "52582"
+    },
+    "contact": {
+        "phone": "921.239.9642x36609",
+        "servicePhone": "800570576"
+    },
+    "birthday": "1912-23-05",
+    "ip": "73.107.204.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Course appear soldier point baby. Affect forward free mother occur subject explain wind. Son clearly score door school.",
+        "bio": "Want concern require series. Myself so suggest. Health walk current. Find set record class must science action."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
